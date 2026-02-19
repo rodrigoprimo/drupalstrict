@@ -1,6 +1,6 @@
 {
     "name": "andrewholgate/drupalstrict",
-    "type": "library",
+    "type": "phpcodesniffer-standard",
     "description": "Drupal Strict: Strictly enforces additional coding standards for Drupal development using PHP CodeSniffer.",
     "keywords": [
         "phpcs",
